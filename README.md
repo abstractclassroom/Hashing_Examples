@@ -72,3 +72,39 @@ shasum -a 256 sample_file.txt
 shasum -a 512 sample_file.txt
 ```
 
+## Generating Hashes in Python
+
+Python has a built-in library called `hashlib` that provides functions for generating hash values using various algorithms.  Below is an example of how to generate hash values for a file using Python:
+
+```python
+import hashlib
+
+def compute_hashes(file_path):
+    with open(file_path, 'rb') as f:
+        file_data = f.read()
+        
+        md5_hash = hashlib.md5(file_data).hexdigest()
+        sha1_hash = hashlib.sha1(file_data).hexdigest()
+        sha256_hash = hashlib.sha256(file_data).hexdigest()
+        sha512_hash = hashlib.sha512(file_data).hexdigest()
+        
+        return md5_hash, sha1_hash, sha256_hash, sha512_hash
+```
+
+The file `hashing_examples.py` in this repository contains a complete implementation of the above function.
+
+```python
+python3 hashing_examples.py sample_file.txt
+```
+
+This command should print the following output:
+
+```bash
+
+MD5: 99abb860b16c69c9d0823f6e2908c610
+SHA-1: 777b402a1a44a497f430ba71105fb41bc787b4d2
+SHA-256: b7428e5f6c2cea64575be44ccbcd07f8eded4ee9929bba3373dd7c9cf3b775f1
+SHA-512: 92e2ffc3ce947e28817246e35b9c76ec582ee0813d5f5ce19c6e89a5ae982ad85bd63ef7a2639f8b1ab6e9278d922290573a8c29cef17feaf8f7ecf4553b4d7
+```
+
+Notice that `hexdigest()` is used to convert the binary hash value into a hexadecimal string for easier readability. 
