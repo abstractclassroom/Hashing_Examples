@@ -1,0 +1,1 @@
+MD5 (sample_file.txt) = 99abb860b16c69c9d0823f6e2908c610

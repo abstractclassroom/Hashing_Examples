@@ -1,0 +1,1 @@
+MD5 (sample_file_no_last_period.txt) = 5fc31b8e12f82b84a09a3b53cb8eaba4

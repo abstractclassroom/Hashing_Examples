@@ -1,0 +1,7 @@
+This is a sample file created for demonstration purposes.
+
+It contains multiple lines of text.
+
+It will be used to show how to calculate hash values for files.
+
+There will be another file created with the same content, but different file name, to demonstrate that the hash values will be the same for identical content, regardless of the file name
