@@ -36,7 +36,6 @@ Hash values are typically binary data, but they are often represented in hexadec
 
 Hexademcial makes it easier for humand to compare hashes at a glance.  It is more difficult to compare two long binary strings.
 
-## Hash Value Examples
 
 
 ## Computed Hashes (MD5 / SHA-1 / SHA-256 / SHA-512)
