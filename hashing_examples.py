@@ -1,4 +1,8 @@
-
+"""
+Example of hashing files with multiple algorithms.
+Usage:
+    python hashing_examples.py <file1> [<file2> ...]
+"""
 
 import hashlib
 import sys
