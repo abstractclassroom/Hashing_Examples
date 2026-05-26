@@ -51,5 +51,25 @@ The following hashes were computed for each file in this repository.
 | `shattered-1.pdf` | `ee4aa52b139d925f8d8884402b0a750c` | `38762cf7f55934b34d179ae6a4c80cadccbb7f0a` | `2bb787a73e37352f92383abe7e2902936d1059ad9f1ba6daaa9c1e58ee6970d0` | `3c19b2cbcf72f7f5b252ea31677b8f2323d6119e49bcc0fb55931d00132385f1e749bb24cbd68c04ac826ae8421802825d3587fe185abf709669bb9693f6b416` |
 | `shattered-2.pdf` | `ee4aa52b139d925f8d8884402b0a750c` | `38762cf7f55934b34d179ae6a4c80cadccbb7f0a` | `2bb787a73e37352f92383abe7e2902936d1059ad9f1ba6daaa9c1e58ee6970d0` | `3c19b2cbcf72f7f5b252ea31677b8f2323d6119e49bcc0fb55931d00132385f1e749bb24cbd68c04ac826ae8421802825d3587fe185abf709669bb9693f6b416` |
 
+## Command Line Hashing Tools
 
+To compute the hash values for the files, you can use command line tools such as `md5sum`, `sha1sum`, `sha256sum`, and `sha512sum`.  These tools are available on most Unix-like operating systems, including Linux and macOS.  For Windows, you can use PowerShell or third-party tools to compute hash values.  GitBash on Windows also provides linux-like command line tools, including the hashing tools mentioned above.
+
+To compute the hash values for a file on Linux, you can use the following commands:
+
+```bash
+md5sum sample_file.txt
+sha1sum sample_file.txt
+sha256sum sample_file.txt
+sha512sum sample_file.txt
+```
+
+To do this on MacOS, you can use the following commands:
+
+```bash
+md5 sample_file.txt
+shasum -a 1 sample_file.txt
+shasum -a 256 sample_file.txt
+shasum -a 512 sample_file.txt
+```
 
